@@ -16,12 +16,15 @@ If your folder contains a "mat" folder, open that folder until you can see the "
 
 Double click the "MemoryAnalyzer.exe" file to start the tool. Once the program has started you should see something like this:
 
-
+![Eclipse Mat Startup Screen](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/eclipseMemoryAnalyzerStartupScreen.png?raw=true)
 
 ## Install IBM .phd heapdump reading capabilities
 
 In it's current state the Eclipse Memory Analysis Tool is unable to open IBM .phd heap dump files. To add this capability you need to install IBM DTFJ tool into the Eclipse Memory Analysis Tool.
 
+To do this you will need to bring up the software installation popup by going to the menu bar and clicking Help -> Install New Software...
+
+Then you will need to add the IBM DTFJ Repository to the list of known repositories
 # Resources
 1. https://wiki.eclipse.org/MemoryAnalyzer
 2. http://www.ibm.com/developerworks/java/jdk/tools/dtfj.html#installation
