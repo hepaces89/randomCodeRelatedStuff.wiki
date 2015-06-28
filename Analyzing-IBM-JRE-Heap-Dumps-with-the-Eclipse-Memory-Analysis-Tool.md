@@ -30,11 +30,29 @@ Then you will need to add the IBM DTFJ Repository to the list of known repositor
 
 ![Install New Software button](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installNewSoftware_installNewSoftwarePopup.png?raw=true)
 
-Then in this new pop up you can enter a repository name e.g. "IBM DTFJ tool" along with the URL to the repository [http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/](http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/) and click
+Then in this new pop up you can enter a repository name e.g. "IBM DTFJ tool" along with the URL to the repository [http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/](http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/) and click "Ok".
 
 ![Add Repo Popup](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installNewSoftware_addRepoPopup.png?raw=true)
 
+Then check the "IBM Monitoring and Diagnostic Tools" option to indicate that the DTFJ tool should be installed and click "Next".
 
+![Select DTFJ tool option](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/selectDTFJToolToInstall.png?raw=true)
+
+Click Next on the Install Detail page
+
+![Install Details Page](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installDetailsPage.png?raw=true)
+
+Read and agree to the License and then click "Finish" if you agree to the license agreement.
+
+![License Page](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/readAndAgree.png?raw=true)
+
+Wait while the software installs.
+
+![wait for install](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/waitToInstallSoftware.png?raw=true)
+
+Once the software is done, you may need to restart the Eclipse Memory Analyzer. Please do so.
+
+![Restart Dialogue](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/restartMAT.png?raw=true)
 
 # Resources
 1. https://wiki.eclipse.org/MemoryAnalyzer
