@@ -24,7 +24,18 @@ In it's current state the Eclipse Memory Analysis Tool is unable to open IBM .ph
 
 To do this you will need to bring up the software installation popup by going to the menu bar and clicking Help -> Install New Software...
 
-Then you will need to add the IBM DTFJ Repository to the list of known repositories
+![click Help -> Install New Software](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installNewSoftware_clickInstallNewSoftware.png?raw=true)
+
+Then you will need to add the IBM DTFJ Repository to the list of known repositories. To do this you should click on the "Add" button to display the "Add Repository" pop up.
+
+![Install New Software button](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installNewSoftware_installNewSoftwarePopup.png?raw=true)
+
+Then in this new pop up you can enter a repository name e.g. "IBM DTFJ tool" along with the URL to the repository [http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/](http://public.dhe.ibm.com/ibmdl/export/pub/software/websphere/runtimes/tools/dtfj/) and click
+
+![Add Repo Popup](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/installNewSoftware_addRepoPopup.png?raw=true)
+
+
+
 # Resources
 1. https://wiki.eclipse.org/MemoryAnalyzer
 2. http://www.ibm.com/developerworks/java/jdk/tools/dtfj.html#installation
