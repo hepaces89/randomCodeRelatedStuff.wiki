@@ -54,6 +54,25 @@ Once the software is done, you may need to restart the Eclipse Memory Analyzer. 
 
 ![Restart Dialogue](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/restartMAT.png?raw=true)
 
+# Opening and Examining the .phd file
+
+## Open the .phd file
+You can then open the phd file and examine its contents by going to the menu bar and clicking "File -> "
+
+![Open Heap Dump](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/openHeapDump.png?raw=true)
+
+Then in the open file dialog, navigate to the desired .phd file and open it.
+
+![File Dialog](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/openHeapDump_fileSelection.png?raw=true)
+
+After a quick loading screen, you should then be presented with a "Getting Started Wizard". For now accept the default selection and click "Finish".
+
+![Getting Started Wizard](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/gettingStartedWizard.png?raw=true)
+
+After some processing you should be presented with the "Leak Report":
+
+![Leak Suspects Report](https://github.com/hepaces89/randomCodeRelatedStuff/blob/master/imagesForIBMHeapDumpAnalysisTutorial/leakSuspects.png?raw=true)
+
 # Resources
 1. https://wiki.eclipse.org/MemoryAnalyzer
 2. http://www.ibm.com/developerworks/java/jdk/tools/dtfj.html#installation
